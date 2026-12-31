@@ -1,0 +1,33 @@
+{
+  "name": "twistclips-starter",
+  "version": "1.0.0",
+  "description": "TwistClips • Remotion 50 FPS",
+  "main": "src/V2.tsx",
+  "scripts": {
+    "studio": "remotion studio src/V2.tsx",
+    "still": "remotion still src/V2.tsx TwistV2 preview.png --frame=35 --scale=0.5 --overwrite"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "UNLICENSED",
+  "type": "commonjs",
+  "dependencies": {
+    "@fontsource/montserrat": "^6.0.0",
+    "@fontsource/russo-one": "^6.0.0",
+    "@remotion/bundler": "4.0.551",
+    "@remotion/captions": "4.0.551",
+    "@remotion/cli": "4.0.551",
+    "@remotion/media": "4.0.551",
+    "@remotion/renderer": "4.0.551",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.551"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.5",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "typescript": "7.1.2"
+  },
+  "private": true
+}

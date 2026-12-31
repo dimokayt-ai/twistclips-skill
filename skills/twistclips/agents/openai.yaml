@@ -1,0 +1,4 @@
+interface:
+  display_name: "TwistClips 2.0"
+  short_description: "Создание и проверка мультфильмов TwistClips"
+  default_prompt: "Используй $twistclips для подготовки выпуска TwistClips по утверждённому стилю."
