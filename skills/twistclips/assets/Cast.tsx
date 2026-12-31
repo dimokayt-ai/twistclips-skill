@@ -51,6 +51,7 @@ export function Caption({frame,words}:{frame:number,words:{start:number,end:numb
  const i=words.findIndex(w=>frame>=w.start&&frame<w.end)
  if(i<0)return null
  const first=Math.floor(i/4)*4,card=words.slice(first,first+4)
- return <text x="540" y="1600" textAnchor="middle" paintOrder="stroke" fontFamily="Montserrat,Arial" fontSize={Math.min(82,1280/card.map(w=>w.text).join(' ').length)} fontWeight="900" stroke={ink} strokeWidth="13" strokeLinejoin="round">{card.map((w,j)=><tspan key={j} fill={first+j===i?'#ffde47':'white'}>{(j?' ':'')+w.text}</tspan>)}</text>
+ return <text x="540" y="440" textAnchor="middle" paintOrder="stroke" fontFamily="Montserrat,Arial" fontSize={Math.min(82,1280/card.map(w=>w.text).join(' ').length)} fontWeight="900" stroke={ink} strokeWidth="13" strokeLinejoin="round">{card.map((w,j)=><tspan key={j} fill={first+j===i?'#ffde47':'white'}>{(j?' ':'')+w.text}</tspan>)}</text>
 }
+
 
